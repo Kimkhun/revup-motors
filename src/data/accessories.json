@@ -1,0 +1,58 @@
+[
+  {
+    "id": "wall-charger",
+    "name": "7 kW Home Wall Charger",
+    "price": 590,
+    "icon": "plug",
+    "tagline": "Installed at your home",
+    "description": "Charge overnight from empty to full. Price includes standard installation in Phnom Penh by a certified electrician."
+  },
+  {
+    "id": "portable-charger",
+    "name": "Portable EV Charger",
+    "price": 240,
+    "icon": "battery",
+    "tagline": "Type 2, plugs into any socket",
+    "description": "Keep it in the boot for top-ups at home, at the office or at a friend's place. Adjustable 8–16 A."
+  },
+  {
+    "id": "dashcam",
+    "name": "4K Front + Rear Dash Cam",
+    "price": 129,
+    "icon": "camera",
+    "tagline": "With parking mode",
+    "description": "Records in 4K at the front and 1080p at the rear, with GPS, Wi-Fi app and 24-hour parking guard."
+  },
+  {
+    "id": "tint",
+    "name": "Ceramic Window Tint",
+    "price": 260,
+    "icon": "sun",
+    "tagline": "Blocks 99% UV, keeps it cool",
+    "description": "Nano-ceramic film for all windows. Rejects heat without affecting phone signal. Lifetime warranty."
+  },
+  {
+    "id": "ppf",
+    "name": "Paint Protection Film",
+    "price": 690,
+    "icon": "shield",
+    "tagline": "Front-end coverage",
+    "description": "Self-healing clear film on the bonnet, bumper, fenders and mirrors. Shrugs off stone chips."
+  },
+  {
+    "id": "coating",
+    "name": "Ceramic Coating",
+    "price": 350,
+    "icon": "sparkles",
+    "tagline": "Showroom shine for 3 years",
+    "description": "9H ceramic coating with paint correction. Water beads off, dirt washes away easily."
+  },
+  {
+    "id": "mats",
+    "name": "3D All-Weather Floor Mats",
+    "price": 89,
+    "icon": "layers",
+    "tagline": "Custom-fit, waterproof",
+    "description": "Laser-measured for your model. Raised edges trap rain, mud and spilled iced coffee."
+  }
+]

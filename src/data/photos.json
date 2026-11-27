@@ -1,0 +1,558 @@
+{
+  "byd-seal": [
+    {
+      "src": "/cars/byd-seal/1.jpg",
+      "kind": "exterior",
+      "color": "Atlantis Grey",
+      "cut": "/cars/byd-seal/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-seal/3.jpg",
+      "kind": "exterior",
+      "color": "Horizon Blue",
+      "cut": "/cars/byd-seal/3-cut.webp"
+    }
+  ],
+  "byd-atto3": [
+    {
+      "src": "/cars/byd-atto3/1.jpg",
+      "kind": "exterior",
+      "color": "Ski White",
+      "cut": "/cars/byd-atto3/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-atto3/2.jpg",
+      "kind": "exterior",
+      "color": "Boulder Grey",
+      "cut": "/cars/byd-atto3/2-cut.webp"
+    }
+  ],
+  "xiaomi-su7": [
+    {
+      "src": "/cars/xiaomi-su7/1.jpg",
+      "kind": "exterior",
+      "color": "Lava Orange",
+      "cut": "/cars/xiaomi-su7/1-cut.webp"
+    },
+    {
+      "src": "/cars/xiaomi-su7/2.jpg",
+      "kind": "exterior",
+      "color": "Olivine Green",
+      "cut": "/cars/xiaomi-su7/2-cut.webp"
+    },
+    {
+      "src": "/cars/xiaomi-su7/3.jpg",
+      "kind": "exterior",
+      "color": "Elegant Purple",
+      "cut": "/cars/xiaomi-su7/3-cut.webp"
+    }
+  ],
+  "zeekr-001": [
+    {
+      "src": "/cars/zeekr-001/1.jpg",
+      "kind": "exterior",
+      "color": "Sunset Orange",
+      "cut": "/cars/zeekr-001/1-cut.webp"
+    },
+    {
+      "src": "/cars/zeekr-001/2.jpg",
+      "kind": "exterior",
+      "color": "Cloud Silver",
+      "cut": "/cars/zeekr-001/2-cut.webp"
+    }
+  ],
+  "geely-ex5": [
+    {
+      "src": "/cars/geely-ex5/1.jpg",
+      "kind": "exterior",
+      "color": "Glacier Silver",
+      "cut": "/cars/geely-ex5/1-cut.webp"
+    },
+    {
+      "src": "/cars/geely-ex5/2.jpg",
+      "kind": "exterior",
+      "color": "Snow White",
+      "cut": "/cars/geely-ex5/2-cut.webp"
+    }
+  ],
+  "haval-h6": [
+    {
+      "src": "/cars/haval-h6/2.jpg",
+      "kind": "exterior",
+      "color": "Lunar Grey",
+      "cut": "/cars/haval-h6/2-cut.webp"
+    }
+  ],
+  "chery-tiggo8": [
+    {
+      "src": "/cars/chery-tiggo8/1.jpg",
+      "kind": "exterior",
+      "color": "Pearl White",
+      "cut": "/cars/chery-tiggo8/1-cut.webp"
+    },
+    {
+      "src": "/cars/chery-tiggo8/2.jpg",
+      "kind": "exterior",
+      "color": "Carbon Black",
+      "cut": "/cars/chery-tiggo8/2-cut.webp"
+    }
+  ],
+  "jetour-t2": [
+    {
+      "src": "/cars/jetour-t2/1.jpg",
+      "kind": "exterior",
+      "color": "Desert Grey",
+      "cut": "/cars/jetour-t2/1-cut.webp"
+    },
+    {
+      "src": "/cars/jetour-t2/2.jpg",
+      "kind": "exterior",
+      "color": "Obsidian Black",
+      "cut": "/cars/jetour-t2/2-cut.webp"
+    }
+  ],
+  "changan-cs75": [
+    {
+      "src": "/cars/changan-cs75/1.jpg",
+      "kind": "exterior",
+      "color": "Polar White",
+      "cut": "/cars/changan-cs75/1-cut.webp"
+    },
+    {
+      "src": "/cars/changan-cs75/2.jpg",
+      "kind": "exterior",
+      "color": "Stone Grey",
+      "cut": "/cars/changan-cs75/2-cut.webp"
+    }
+  ],
+  "tank-300": [
+    {
+      "src": "/cars/tank-300/1.jpg",
+      "kind": "exterior",
+      "color": "Concrete Grey",
+      "cut": "/cars/tank-300/1-cut.webp"
+    },
+    {
+      "src": "/cars/tank-300/2.jpg",
+      "kind": "exterior",
+      "color": "Sahara Orange",
+      "cut": "/cars/tank-300/2-cut.webp"
+    }
+  ],
+  "byd-shark6": [
+    {
+      "src": "/cars/byd-shark6/1.jpg",
+      "kind": "exterior",
+      "color": "Glacier White",
+      "cut": "/cars/byd-shark6/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-shark6/2.jpg",
+      "kind": "exterior",
+      "color": "Midnight Black",
+      "cut": "/cars/byd-shark6/2-cut.webp"
+    },
+    {
+      "src": "/cars/byd-shark6/3.jpg",
+      "kind": "interior"
+    }
+  ],
+  "hongqi-h9": [
+    {
+      "src": "/cars/hongqi-h9/1.jpg",
+      "kind": "exterior",
+      "color": "Imperial Black",
+      "cut": "/cars/hongqi-h9/1-cut.webp"
+    },
+    {
+      "src": "/cars/hongqi-h9/2.jpg",
+      "kind": "exterior",
+      "color": "Champagne Gold",
+      "cut": "/cars/hongqi-h9/2-cut.webp"
+    },
+    {
+      "src": "/cars/hongqi-h9/3.jpg",
+      "kind": "exterior",
+      "color": "Flag Red",
+      "cut": "/cars/hongqi-h9/3-cut.webp"
+    }
+  ],
+  "byd-dolphin": [
+    {
+      "src": "/cars/byd-dolphin/2.jpg",
+      "kind": "exterior",
+      "color": "Surf Blue",
+      "cut": "/cars/byd-dolphin/2-cut.webp"
+    }
+  ],
+  "byd-seagull": [
+    {
+      "src": "/cars/byd-seagull/1.jpg",
+      "kind": "exterior",
+      "color": "Spring Green",
+      "cut": "/cars/byd-seagull/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-seagull/2.jpg",
+      "kind": "exterior",
+      "color": "Polar White",
+      "cut": "/cars/byd-seagull/2-cut.webp"
+    }
+  ],
+  "byd-sealion7": [
+    {
+      "src": "/cars/byd-sealion7/1.jpg",
+      "kind": "exterior",
+      "color": "Atlantis Grey",
+      "cut": "/cars/byd-sealion7/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-sealion7/2.jpg",
+      "kind": "exterior",
+      "color": "Aurora White",
+      "cut": "/cars/byd-sealion7/2-cut.webp"
+    }
+  ],
+  "byd-han": [
+    {
+      "src": "/cars/byd-han/1.jpg",
+      "kind": "exterior",
+      "color": "Titanium Grey",
+      "cut": "/cars/byd-han/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-han/2.jpg",
+      "kind": "exterior",
+      "color": "Emperor Red",
+      "cut": "/cars/byd-han/2-cut.webp"
+    },
+    {
+      "src": "/cars/byd-han/3.jpg",
+      "kind": "exterior",
+      "color": "Snow White",
+      "cut": "/cars/byd-han/3-cut.webp"
+    }
+  ],
+  "byd-tang": [
+    {
+      "src": "/cars/byd-tang/1.jpg",
+      "kind": "exterior",
+      "color": "Obsidian Black",
+      "cut": "/cars/byd-tang/1-cut.webp"
+    },
+    {
+      "src": "/cars/byd-tang/2.jpg",
+      "kind": "exterior",
+      "color": "Time Grey",
+      "cut": "/cars/byd-tang/2-cut.webp"
+    }
+  ],
+  "geely-coolray": [
+    {
+      "src": "/cars/geely-coolray/1.jpg",
+      "kind": "exterior",
+      "color": "Racing Red",
+      "cut": "/cars/geely-coolray/1-cut.webp"
+    },
+    {
+      "src": "/cars/geely-coolray/2.jpg",
+      "kind": "exterior",
+      "color": "Crystal White",
+      "cut": "/cars/geely-coolray/2-cut.webp"
+    },
+    {
+      "src": "/cars/geely-coolray/3.jpg",
+      "kind": "exterior",
+      "color": "Stealth Grey",
+      "cut": "/cars/geely-coolray/3-cut.webp"
+    }
+  ],
+  "geely-monjaro": [
+    {
+      "src": "/cars/geely-monjaro/1.jpg",
+      "kind": "exterior",
+      "color": "Silver Fox",
+      "cut": "/cars/geely-monjaro/1-cut.webp"
+    },
+    {
+      "src": "/cars/geely-monjaro/2.jpg",
+      "kind": "exterior",
+      "color": "Abyss Blue",
+      "cut": "/cars/geely-monjaro/2-cut.webp"
+    }
+  ],
+  "omoda-5": [
+    {
+      "src": "/cars/omoda-5/1.jpg",
+      "kind": "exterior",
+      "color": "Moon Grey",
+      "cut": "/cars/omoda-5/1-cut.webp"
+    },
+    {
+      "src": "/cars/omoda-5/2.jpg",
+      "kind": "exterior",
+      "color": "Mint Green",
+      "cut": "/cars/omoda-5/2-cut.webp"
+    }
+  ],
+  "jaecoo-j7": [
+    {
+      "src": "/cars/jaecoo-j7/1.jpg",
+      "kind": "exterior",
+      "color": "Moss Green",
+      "cut": "/cars/jaecoo-j7/1-cut.webp"
+    },
+    {
+      "src": "/cars/jaecoo-j7/2.jpg",
+      "kind": "exterior",
+      "color": "Pearl White",
+      "cut": "/cars/jaecoo-j7/2-cut.webp"
+    },
+    {
+      "src": "/cars/jaecoo-j7/3.jpg",
+      "kind": "exterior",
+      "color": "Lake Blue",
+      "cut": "/cars/jaecoo-j7/3-cut.webp"
+    }
+  ],
+  "haval-jolion": [
+    {
+      "src": "/cars/haval-jolion/1.jpg",
+      "kind": "exterior",
+      "color": "Hamilton White",
+      "cut": "/cars/haval-jolion/1-cut.webp"
+    },
+    {
+      "src": "/cars/haval-jolion/2.jpg",
+      "kind": "exterior",
+      "color": "Crimson Red",
+      "cut": "/cars/haval-jolion/2-cut.webp"
+    },
+    {
+      "src": "/cars/haval-jolion/3.jpg",
+      "kind": "exterior",
+      "color": "Sky Blue",
+      "cut": "/cars/haval-jolion/3-cut.webp"
+    }
+  ],
+  "haval-h9": [
+    {
+      "src": "/cars/haval-h9/1.jpg",
+      "kind": "exterior",
+      "color": "Pearl White",
+      "cut": "/cars/haval-h9/1-cut.webp"
+    },
+    {
+      "src": "/cars/haval-h9/2.jpg",
+      "kind": "exterior",
+      "color": "Forest Green",
+      "cut": "/cars/haval-h9/2-cut.webp"
+    }
+  ],
+  "mg-4": [
+    {
+      "src": "/cars/mg-4/1.jpg",
+      "kind": "exterior",
+      "color": "Dover White",
+      "cut": "/cars/mg-4/1-cut.webp"
+    },
+    {
+      "src": "/cars/mg-4/2.jpg",
+      "kind": "exterior",
+      "color": "Holborn Blue",
+      "cut": "/cars/mg-4/2-cut.webp"
+    }
+  ],
+  "mg-zs": [
+    {
+      "src": "/cars/mg-zs/1.jpg",
+      "kind": "exterior",
+      "color": "Battersea Blue",
+      "cut": "/cars/mg-zs/1-cut.webp"
+    },
+    {
+      "src": "/cars/mg-zs/2.jpg",
+      "kind": "exterior",
+      "color": "Dover White",
+      "cut": "/cars/mg-zs/2-cut.webp"
+    },
+    {
+      "src": "/cars/mg-zs/3.jpg",
+      "kind": "exterior",
+      "color": "Diamond Red",
+      "cut": "/cars/mg-zs/3-cut.webp"
+    }
+  ],
+  "leapmotor-c10": [
+    {
+      "src": "/cars/leapmotor-c10/1.jpg",
+      "kind": "exterior",
+      "color": "Glacier White",
+      "cut": "/cars/leapmotor-c10/1-cut.webp"
+    },
+    {
+      "src": "/cars/leapmotor-c10/2.jpg",
+      "kind": "exterior",
+      "color": "Forest Green",
+      "cut": "/cars/leapmotor-c10/2-cut.webp"
+    },
+    {
+      "src": "/cars/leapmotor-c10/3.jpg",
+      "kind": "exterior",
+      "color": "Graphite Grey",
+      "cut": "/cars/leapmotor-c10/3-cut.webp"
+    }
+  ],
+  "deepal-s07": [
+    {
+      "src": "/cars/deepal-s07/1.jpg",
+      "kind": "exterior",
+      "color": "Glacier Mint",
+      "cut": "/cars/deepal-s07/1-cut.webp"
+    },
+    {
+      "src": "/cars/deepal-s07/2.jpg",
+      "kind": "exterior",
+      "color": "Titan Grey",
+      "cut": "/cars/deepal-s07/2-cut.webp"
+    }
+  ],
+  "nio-et5": [
+    {
+      "src": "/cars/nio-et5/1.jpg",
+      "kind": "exterior",
+      "color": "Cloud White",
+      "cut": "/cars/nio-et5/1-cut.webp"
+    },
+    {
+      "src": "/cars/nio-et5/2.jpg",
+      "kind": "exterior",
+      "color": "Star Silver",
+      "cut": "/cars/nio-et5/2-cut.webp"
+    },
+    {
+      "src": "/cars/nio-et5/3.jpg",
+      "kind": "interior"
+    }
+  ],
+  "xpeng-g6": [
+    {
+      "src": "/cars/xpeng-g6/1.jpg",
+      "kind": "exterior",
+      "color": "Starlight Silver",
+      "cut": "/cars/xpeng-g6/1-cut.webp"
+    },
+    {
+      "src": "/cars/xpeng-g6/2.jpg",
+      "kind": "exterior",
+      "color": "Nebula Grey",
+      "cut": "/cars/xpeng-g6/2-cut.webp"
+    }
+  ],
+  "li-l9": [
+    {
+      "src": "/cars/li-l9/1.jpg",
+      "kind": "exterior",
+      "color": "Silver Grey",
+      "cut": "/cars/li-l9/1-cut.webp"
+    },
+    {
+      "src": "/cars/li-l9/2.jpg",
+      "kind": "exterior",
+      "color": "Moonlight Silver",
+      "cut": "/cars/li-l9/2-cut.webp"
+    },
+    {
+      "src": "/cars/li-l9/3.jpg",
+      "kind": "interior"
+    }
+  ],
+  "aion-y": [
+    {
+      "src": "/cars/aion-y/1.jpg",
+      "kind": "exterior",
+      "color": "Mint Green",
+      "cut": "/cars/aion-y/1-cut.webp"
+    },
+    {
+      "src": "/cars/aion-y/2.jpg",
+      "kind": "exterior",
+      "color": "Lunar Grey",
+      "cut": "/cars/aion-y/2-cut.webp"
+    },
+    {
+      "src": "/cars/aion-y/3.jpg",
+      "kind": "interior"
+    }
+  ],
+  "wuling-air": [
+    {
+      "src": "/cars/wuling-air/1.jpg",
+      "kind": "exterior",
+      "color": "Milk Tea Beige",
+      "cut": "/cars/wuling-air/1-cut.webp"
+    },
+    {
+      "src": "/cars/wuling-air/2.jpg",
+      "kind": "exterior",
+      "color": "Lemon Yellow",
+      "cut": "/cars/wuling-air/2-cut.webp"
+    },
+    {
+      "src": "/cars/wuling-air/3.jpg",
+      "kind": "interior"
+    }
+  ],
+  "hongqi-ehs9": [
+    {
+      "src": "/cars/hongqi-ehs9/1.jpg",
+      "kind": "exterior",
+      "color": "Galaxy Grey",
+      "cut": "/cars/hongqi-ehs9/1-cut.webp"
+    },
+    {
+      "src": "/cars/hongqi-ehs9/2.jpg",
+      "kind": "exterior",
+      "color": "Imperial Black",
+      "cut": "/cars/hongqi-ehs9/2-cut.webp"
+    }
+  ],
+  "zeekr-x": [
+    {
+      "src": "/cars/zeekr-x/1.jpg",
+      "kind": "exterior",
+      "color": "Forest Green",
+      "cut": "/cars/zeekr-x/1-cut.webp"
+    },
+    {
+      "src": "/cars/zeekr-x/2.jpg",
+      "kind": "exterior",
+      "color": "Polar White",
+      "cut": "/cars/zeekr-x/2-cut.webp"
+    },
+    {
+      "src": "/cars/zeekr-x/3.jpg",
+      "kind": "exterior",
+      "color": "Cream Two-Tone",
+      "cut": "/cars/zeekr-x/3-cut.webp"
+    },
+    {
+      "src": "/cars/zeekr-x/4.jpg",
+      "kind": "interior"
+    }
+  ],
+  "tank-500": [
+    {
+      "src": "/cars/tank-500/1.jpg",
+      "kind": "exterior",
+      "color": "Pearl White",
+      "cut": "/cars/tank-500/1-cut.webp"
+    },
+    {
+      "src": "/cars/tank-500/2.jpg",
+      "kind": "exterior",
+      "color": "Titanium Silver",
+      "cut": "/cars/tank-500/2-cut.webp"
+    }
+  ]
+}

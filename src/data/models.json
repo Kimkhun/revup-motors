@@ -1,0 +1,353 @@
+[
+  {
+    "id": "byd-seal", "brand": "BYD", "model": "Seal", "body": "Sedan", "powertrain": "Electric", "seats": 5,
+    "tagline": "Electric sport sedan with cell-to-body Blade Battery",
+    "description": "A low, ocean-inspired silhouette over BYD's cell-to-body Blade Battery. Rear-drive balance, a 15.6\" rotating screen and quick DC charging make it the enthusiast's pick of the BYD range.",
+    "specs": [["Battery", "Blade LFP, cell-to-body"], ["Charging", "AC 11 kW · DC up to 150 kW"], ["Screen", "15.6\" rotating"], ["Warranty", "8 yrs battery / 6 yrs vehicle"]],
+    "trims": [
+      { "id": "dynamic", "name": "Dynamic RWD", "price": 38900, "hp": 204, "accel": 7.5, "rangeKm": 460, "drive": "RWD", "features": ["61.4 kWh battery", "18\" alloys", "Heated front seats"] },
+      { "id": "premium", "name": "Premium RWD", "price": 43900, "hp": 313, "accel": 5.9, "rangeKm": 570, "drive": "RWD", "features": ["82.5 kWh battery", "19\" alloys", "Panoramic glass roof", "Dynaudio sound"] },
+      { "id": "performance", "name": "Performance AWD", "price": 49900, "hp": 530, "accel": 3.8, "rangeKm": 520, "drive": "AWD", "features": ["Dual motor", "Head-up display", "Ventilated seats", "Adaptive dampers"] }
+    ]
+  },
+  {
+    "id": "byd-atto3", "brand": "BYD", "model": "Atto 3", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "The compact electric SUV that started it all",
+    "description": "Roomy, quiet and easy to live with. A gym-inspired cabin, panoramic roof and vehicle-to-load so you can power a camping trip or a market stall straight from the car.",
+    "specs": [["Battery", "Blade LFP"], ["Charging", "AC 7 kW · DC up to 88 kW"], ["Boot", "440 L"], ["Extras", "V2L, panoramic roof"]],
+    "trims": [
+      { "id": "standard", "name": "Standard Range", "price": 30900, "hp": 201, "accel": 7.3, "rangeKm": 345, "drive": "FWD", "features": ["49.9 kWh battery", "12.8\" rotating screen", "360° camera"] },
+      { "id": "extended", "name": "Extended Range", "price": 33900, "hp": 201, "accel": 7.3, "rangeKm": 420, "drive": "FWD", "features": ["60.5 kWh battery", "Panoramic roof", "Powered tailgate", "Wireless charging"] }
+    ]
+  },
+  {
+    "id": "byd-dolphin", "brand": "BYD", "model": "Dolphin", "body": "Hatchback", "powertrain": "Electric", "seats": 5,
+    "tagline": "Playful electric hatch for the city",
+    "description": "Compact outside, surprisingly spacious inside thanks to its long wheelbase and flat floor. Easy to park on busy Phnom Penh streets, cheap to run, and full of clever storage.",
+    "specs": [["Battery", "Blade LFP"], ["Charging", "AC 7 kW · DC up to 88 kW"], ["Boot", "345 L"], ["Turning circle", "10.6 m"]],
+    "trims": [
+      { "id": "active", "name": "Active", "price": 22900, "hp": 95, "accel": 12.3, "rangeKm": 340, "drive": "FWD", "features": ["44.9 kWh battery", "12.8\" screen", "Rear camera"] },
+      { "id": "comfort", "name": "Comfort", "price": 26500, "hp": 204, "accel": 7.0, "rangeKm": 427, "drive": "FWD", "features": ["60.4 kWh battery", "Panoramic roof", "Heat pump", "360° camera"] }
+    ]
+  },
+  {
+    "id": "byd-seagull", "brand": "BYD", "model": "Seagull", "body": "Hatchback", "powertrain": "Electric", "seats": 4,
+    "tagline": "China's best-selling small EV",
+    "description": "Also sold as the Dolphin Surf in some markets. A smart, affordable city car with a big rotating screen and all the safety kit, perfect as a first car or a second family car.",
+    "specs": [["Battery", "Blade LFP"], ["Charging", "AC 6.6 kW · DC up to 40 kW"], ["Length", "3,780 mm"], ["Screen", "10.1\" rotating"]],
+    "trims": [
+      { "id": "vitality", "name": "Vitality", "price": 13900, "hp": 74, "accel": 13.5, "rangeKm": 305, "drive": "FWD", "features": ["30 kWh battery", "Keyless entry", "Rear camera"] },
+      { "id": "flying", "name": "Flying", "price": 15900, "hp": 74, "accel": 13.5, "rangeKm": 405, "drive": "FWD", "features": ["38.9 kWh battery", "DC fast charging", "Wireless phone charging"] }
+    ]
+  },
+  {
+    "id": "byd-sealion7", "brand": "BYD", "model": "Sealion 7", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "Coupe-SUV with serious performance",
+    "description": "The Seal's SUV sibling: a sleek fastback roofline, a generous boot and up to 530 hp. Quiet, quick and comfortable on long provincial highways.",
+    "specs": [["Battery", "Blade LFP, cell-to-body"], ["Charging", "DC up to 230 kW"], ["Boot", "520 L + 58 L frunk"], ["Screen", "15.6\" rotating"]],
+    "trims": [
+      { "id": "comfort", "name": "Comfort RWD", "price": 45900, "hp": 313, "accel": 6.7, "rangeKm": 482, "drive": "RWD", "features": ["82.5 kWh battery", "Panoramic roof", "Heated & ventilated seats"] },
+      { "id": "excellence", "name": "Excellence AWD", "price": 52900, "hp": 530, "accel": 4.5, "rangeKm": 456, "drive": "AWD", "features": ["91.3 kWh battery", "Head-up display", "Dynaudio sound", "Electrochromic roof"] }
+    ]
+  },
+  {
+    "id": "byd-han", "brand": "BYD", "model": "Han EV", "body": "Sedan", "powertrain": "Electric", "seats": 5, "luxury": true,
+    "tagline": "BYD's flagship executive sedan",
+    "description": "Named after the Han dynasty, this is BYD's statement car: Nappa leather, a hushed cabin and a dragon-face design. Big enough for chauffeured business trips, fast enough to enjoy yourself.",
+    "specs": [["Battery", "Blade LFP"], ["Length", "4,995 mm"], ["Seats", "Nappa leather, massage front"], ["Audio", "Dynaudio 11-speaker"]],
+    "trims": [
+      { "id": "premium", "name": "Premium FWD", "price": 46900, "hp": 245, "accel": 7.9, "rangeKm": 605, "drive": "FWD", "features": ["85.4 kWh battery", "Ventilated seats", "Ambient lighting"] },
+      { "id": "flagship", "name": "Flagship AWD", "price": 54900, "hp": 517, "accel": 3.9, "rangeKm": 521, "drive": "AWD", "features": ["Dual motor", "Air-quality system", "Massage seats", "Head-up display"] }
+    ]
+  },
+  {
+    "id": "byd-tang", "brand": "BYD", "model": "Tang EV", "body": "SUV", "powertrain": "Electric", "seats": 7,
+    "tagline": "Seven-seat electric family SUV",
+    "description": "A three-row electric SUV with all-wheel drive and real room for seven. The Tang makes the school run and the weekend trip to Kampot equally relaxing.",
+    "specs": [["Battery", "Blade LFP, 108.8 kWh"], ["Seats", "7 (2+3+2)"], ["Towing", "1,500 kg"], ["Extras", "V2L, 15.6\" screen"]],
+    "trims": [
+      { "id": "awd", "name": "AWD 7-seat", "price": 59900, "hp": 517, "accel": 4.6, "rangeKm": 530, "drive": "AWD", "features": ["Nappa leather", "Panoramic roof", "Tri-zone climate", "Dynaudio sound"] }
+    ]
+  },
+  {
+    "id": "byd-shark6", "brand": "BYD", "model": "Shark 6", "body": "Pickup", "powertrain": "Plug-in Hybrid", "seats": 5, "offroad": true,
+    "tagline": "Plug-in hybrid pickup, 430 hp",
+    "description": "A double-cab ute that drives on electricity around town and switches to its petrol generator for long hauls. All-wheel drive, 2.5 t towing and a power outlet in the tray.",
+    "specs": [["Powertrain", "1.5T PHEV, dual motor"], ["Payload", "790 kg"], ["Towing", "2,500 kg"], ["Extras", "V2L 6 kW, 12.8\" screen"]],
+    "trims": [
+      { "id": "dynamic", "name": "Dynamic AWD", "price": 46900, "hp": 430, "accel": 5.7, "rangeKm": 100, "economy": "2.0 L/100 km", "drive": "AWD", "features": ["29.6 kWh battery", "Leather seats", "360° camera"] },
+      { "id": "premium", "name": "Premium AWD", "price": 49900, "hp": 430, "accel": 5.7, "rangeKm": 100, "economy": "2.0 L/100 km", "drive": "AWD", "features": ["Tonneau cover", "Ventilated seats", "Off-road modes", "Tow bar"] }
+    ]
+  },
+  {
+    "id": "xiaomi-su7", "brand": "Xiaomi", "model": "SU7", "body": "Sedan", "powertrain": "Electric", "seats": 5,
+    "tagline": "The phone maker's supercar-shaped sedan",
+    "description": "Xiaomi's first car connects seamlessly with your phone, tablet and smart home. HyperOS runs the cabin, and the low-drag body gives it long legs on the highway.",
+    "specs": [["Cabin OS", "Xiaomi HyperOS"], ["Drag coefficient", "0.195 Cd"], ["Screen", "16.1\" 3K"], ["Range standard", "CLTC"]],
+    "trims": [
+      { "id": "standard", "name": "Standard RWD", "price": 39900, "hp": 295, "accel": 5.3, "rangeKm": 700, "drive": "RWD", "features": ["73.6 kWh battery", "19\" alloys", "Xiaomi Pilot"] },
+      { "id": "pro", "name": "Pro RWD", "price": 44900, "hp": 295, "accel": 5.7, "rangeKm": 830, "drive": "RWD", "features": ["94.3 kWh battery", "LiDAR assist", "25-speaker audio"] },
+      { "id": "max", "name": "Max AWD", "price": 54900, "hp": 673, "accel": 2.8, "rangeKm": 800, "drive": "AWD", "features": ["101 kWh, 800 V", "Air suspension", "Active rear wing", "Brembo brakes"] }
+    ]
+  },
+  {
+    "id": "zeekr-001", "brand": "Zeekr", "model": "001", "body": "Wagon", "powertrain": "Electric", "seats": 5, "luxury": true,
+    "tagline": "Dual-motor shooting brake",
+    "description": "Part sports wagon, part grand tourer. Air suspension, frameless doors and an all-wheel-drive setup that launches harder than most supercars.",
+    "specs": [["Suspension", "Adaptive air"], ["Boot", "539 L"], ["Doors", "Frameless, soft-close"], ["Charging", "DC up to 360 kW"]],
+    "trims": [
+      { "id": "long-range", "name": "Long Range RWD", "price": 54900, "hp": 422, "accel": 5.9, "rangeKm": 650, "drive": "RWD", "features": ["100 kWh battery", "Yamaha audio", "Air suspension"] },
+      { "id": "privilege", "name": "Privilege AWD", "price": 59900, "hp": 544, "accel": 3.8, "rangeKm": 620, "drive": "AWD", "features": ["Dual motor", "Massage seats", "Head-up display", "22\" wheels"] }
+    ]
+  },
+  {
+    "id": "zeekr-x", "brand": "Zeekr", "model": "X", "body": "SUV", "powertrain": "Electric", "seats": 5, "luxury": true,
+    "tagline": "Compact premium crossover",
+    "description": "Small footprint, big-car quality. Frameless doors, a fridge between the front seats and a cabin that feels like a boutique hotel. A rival to the Volvo EX30 at a sharper price.",
+    "specs": [["Platform", "SEA, 400 V"], ["Doors", "Frameless, power-assisted"], ["Extras", "Mini fridge, Yamaha audio"], ["Boot", "362 L"]],
+    "trims": [
+      { "id": "you", "name": "You RWD", "price": 35900, "hp": 272, "accel": 5.8, "rangeKm": 446, "drive": "RWD", "features": ["66 kWh battery", "Panoramic roof", "14.6\" screen"] },
+      { "id": "privilege", "name": "Privilege AWD", "price": 41900, "hp": 428, "accel": 3.8, "rangeKm": 425, "drive": "AWD", "features": ["Dual motor", "Head-up display", "Massage seats"] }
+    ]
+  },
+  {
+    "id": "geely-ex5", "brand": "Geely", "model": "EX5", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "Big-screen family EV at a friendly price",
+    "description": "Known as the Galaxy E5 in China, the EX5 brings a 15.4\" screen, Flyme Auto and a spacious, flat-floored cabin to the family SUV segment.",
+    "specs": [["Battery", "Aegis LFP, 60.2 kWh"], ["Charging", "DC 30–80% in 20 min"], ["Screen", "15.4\" 2.5K"], ["Extras", "V2L, 360° camera"]],
+    "trims": [
+      { "id": "pro", "name": "Pro", "price": 27900, "hp": 218, "accel": 6.9, "rangeKm": 410, "drive": "FWD", "features": ["Fabric/vegan leather", "Adaptive cruise", "Heat pump"] },
+      { "id": "max", "name": "Max", "price": 31500, "hp": 218, "accel": 6.9, "rangeKm": 410, "drive": "FWD", "features": ["Panoramic roof", "Ventilated seats", "Head-up display", "16-speaker audio"] }
+    ]
+  },
+  {
+    "id": "geely-coolray", "brand": "Geely", "model": "Coolray", "body": "SUV", "powertrain": "Petrol", "seats": 5,
+    "tagline": "Sporty small SUV with a punchy turbo",
+    "description": "A fun-to-drive compact SUV with sharp styling and a lively 1.5 turbo. A favourite with young drivers in Southeast Asia for its value and features.",
+    "specs": [["Engine", "1.5 TD turbo petrol"], ["Gearbox", "7-speed DCT"], ["Fuel tank", "45 L"], ["Boot", "330 L"]],
+    "trims": [
+      { "id": "comfort", "name": "Comfort", "price": 19900, "hp": 174, "accel": 7.9, "economy": "6.4 L/100 km", "drive": "FWD", "features": ["10.25\" screen", "Rear camera", "Cruise control"] },
+      { "id": "sport", "name": "Sport", "price": 22900, "hp": 174, "accel": 7.9, "economy": "6.4 L/100 km", "drive": "FWD", "features": ["Sunroof", "360° camera", "Sport seats", "Red brake calipers"] }
+    ]
+  },
+  {
+    "id": "geely-monjaro", "brand": "Geely", "model": "Monjaro", "body": "SUV", "powertrain": "Petrol", "seats": 5, "luxury": true,
+    "tagline": "Volvo-engineered flagship SUV",
+    "description": "Built on the CMA platform shared with Volvo, the Monjaro (Xingyue L) offers premium-brand refinement, triple screens and an Infinity sound system for a mainstream price.",
+    "specs": [["Engine", "2.0 TD turbo petrol"], ["Gearbox", "8-speed automatic"], ["Platform", "CMA (shared with Volvo)"], ["Screens", "Triple 12.3\""]],
+    "trims": [
+      { "id": "premium", "name": "Premium 2WD", "price": 34900, "hp": 218, "accel": 7.9, "economy": "7.4 L/100 km", "drive": "FWD", "features": ["Leather seats", "Panoramic roof", "Adaptive cruise"] },
+      { "id": "flagship", "name": "Flagship AWD", "price": 39900, "hp": 238, "accel": 7.7, "economy": "7.8 L/100 km", "drive": "AWD", "features": ["Infinity audio", "Head-up display", "Massage seats", "Air purifier"] }
+    ]
+  },
+  {
+    "id": "haval-h6", "brand": "Haval", "model": "H6", "body": "SUV", "powertrain": "Hybrid", "seats": 5,
+    "tagline": "Self-charging hybrid, no plug needed",
+    "description": "One of China's best-selling SUVs. The H6 HEV switches seamlessly between electric and petrol power: EV-like smoothness in traffic and easy range on long trips.",
+    "specs": [["Engine", "1.5T + electric motor"], ["Gearbox", "Dedicated hybrid (DHT)"], ["Safety", "ADAS L2, 7 airbags"], ["Boot", "600 L"]],
+    "trims": [
+      { "id": "ultra", "name": "Ultra HEV", "price": 32900, "hp": 240, "accel": 7.6, "economy": "5.2 L/100 km", "drive": "FWD", "features": ["12.3\" screen", "Panoramic roof", "360° camera"] },
+      { "id": "gt", "name": "GT PHEV", "price": 38900, "hp": 326, "accel": 5.7, "rangeKm": 110, "economy": "1.6 L/100 km", "drive": "AWD", "features": ["Plug-in hybrid", "Coupe roofline", "Head-up display", "Sport seats"] }
+    ]
+  },
+  {
+    "id": "haval-jolion", "brand": "Haval", "model": "Jolion", "body": "SUV", "powertrain": "Hybrid", "seats": 5,
+    "tagline": "Small SUV, big on space and kit",
+    "description": "The Jolion's boxy shape means a roomy back seat and a practical boot. The hybrid version sips fuel in city traffic while staying smooth and quiet.",
+    "specs": [["Engine", "1.5L + electric motor"], ["Gearbox", "Dedicated hybrid (DHT)"], ["Boot", "430 L"], ["Safety", "7 airbags, AEB"]],
+    "trims": [
+      { "id": "lux", "name": "Lux 1.5T", "price": 21900, "hp": 148, "accel": 9.8, "economy": "7.1 L/100 km", "drive": "FWD", "features": ["Petrol turbo", "10.25\" screen", "Rear camera"] },
+      { "id": "hybrid", "name": "Ultra Hybrid", "price": 26900, "hp": 188, "accel": 8.9, "economy": "4.7 L/100 km", "drive": "FWD", "features": ["Self-charging hybrid", "Head-up display", "Wireless charging", "360° camera"] }
+    ]
+  },
+  {
+    "id": "haval-h9", "brand": "Haval", "model": "H9", "body": "SUV", "powertrain": "Diesel", "seats": 7, "offroad": true,
+    "tagline": "Body-on-frame 7-seater for any road",
+    "description": "A proper ladder-frame SUV with low-range 4WD and a locking rear diff, yet with leather, massage seats and three rows of space. A Prado alternative for less.",
+    "specs": [["Engine", "2.4 turbo-diesel"], ["Gearbox", "9-speed automatic"], ["Drive", "4WD with low range"], ["Towing", "2,500 kg"]],
+    "trims": [
+      { "id": "lux", "name": "Lux 4WD", "price": 44900, "hp": 184, "accel": 10.9, "economy": "8.9 L/100 km", "drive": "4WD", "features": ["7 seats", "Rear diff lock", "14.6\" screen"] },
+      { "id": "ultra", "name": "Ultra 4WD", "price": 49900, "hp": 184, "accel": 10.9, "economy": "8.9 L/100 km", "drive": "4WD", "features": ["Massage seats", "Air suspension seats", "Infinity audio", "Transparent chassis camera"] }
+    ]
+  },
+  {
+    "id": "tank-300", "brand": "Tank", "model": "300", "body": "SUV", "powertrain": "Petrol", "seats": 5, "offroad": true,
+    "tagline": "Body-on-frame icon with three locking diffs",
+    "description": "A proper ladder frame with front, centre and rear locking differentials. The Tank 300 goes where the roads end, yet feels upmarket inside.",
+    "specs": [["Gearbox", "9-speed automatic"], ["Drive", "Part-time 4WD, low range"], ["Diff locks", "Front, centre, rear"], ["Ground clearance", "224 mm"]],
+    "trims": [
+      { "id": "adventure", "name": "Adventure 2.0T", "price": 46900, "hp": 252, "accel": 9.5, "economy": "10.5 L/100 km", "drive": "4WD", "features": ["Rear diff lock", "12.3\" screen", "Crawl control"] },
+      { "id": "hybrid", "name": "Hybrid Lux", "price": 52900, "hp": 342, "accel": 7.1, "economy": "8.9 L/100 km", "drive": "4WD", "features": ["2.0T hybrid", "Triple diff locks", "Leather seats", "Tank Turn"] }
+    ]
+  },
+  {
+    "id": "tank-500", "brand": "Tank", "model": "500", "body": "SUV", "powertrain": "Hybrid", "seats": 7, "offroad": true, "luxury": true,
+    "tagline": "Luxury off-roader for the whole family",
+    "description": "Think Land Cruiser-sized with a hybrid twist. Seven seats, a quilted leather cabin and serious 4WD hardware underneath. Commanding presence on any road.",
+    "specs": [["Engine", "2.0T hybrid"], ["Gearbox", "9-speed automatic"], ["Drive", "Full-time 4WD"], ["Length", "5,078 mm"]],
+    "trims": [
+      { "id": "business", "name": "Business Hybrid", "price": 62900, "hp": 342, "accel": 8.6, "economy": "9.5 L/100 km", "drive": "4WD", "features": ["7 seats", "Nappa leather", "Air suspension (rear)"] },
+      { "id": "sport", "name": "Sport Hybrid", "price": 67900, "hp": 342, "accel": 8.6, "economy": "9.5 L/100 km", "drive": "4WD", "features": ["Triple diff locks", "Massage seats", "Rear entertainment", "Off-road tyres"] }
+    ]
+  },
+  {
+    "id": "chery-tiggo8", "brand": "Chery", "model": "Tiggo 8 Pro", "body": "SUV", "powertrain": "Petrol", "seats": 7,
+    "tagline": "Seven seats, premium feel",
+    "description": "A three-row family SUV with dual 12.3\" screens, ventilated leather seats and a punchy turbo. Room for the whole family, plus the grandparents.",
+    "specs": [["Engine", "1.6 TGDI petrol"], ["Gearbox", "7-speed DCT"], ["Screens", "Dual 12.3\""], ["Extras", "540° camera"]],
+    "trims": [
+      { "id": "luxury", "name": "Luxury", "price": 29900, "hp": 197, "accel": 8.9, "economy": "7.5 L/100 km", "drive": "FWD", "features": ["7 seats", "Leather seats", "Panoramic roof"] },
+      { "id": "max", "name": "Max 2.0T", "price": 33500, "hp": 251, "accel": 7.8, "economy": "8.2 L/100 km", "drive": "FWD", "features": ["2.0 turbo", "Ventilated seats", "Sony audio", "Head-up display"] }
+    ]
+  },
+  {
+    "id": "omoda-5", "brand": "Omoda", "model": "5", "body": "SUV", "powertrain": "Petrol", "seats": 5,
+    "tagline": "Crossover with a design-first attitude",
+    "description": "Chery's youth brand brings a diamond-pattern grille, a frameless-look cabin and twin 10.25\" screens. Stylish, well-equipped and easy on the wallet.",
+    "specs": [["Engine", "1.5 turbo petrol"], ["Gearbox", "CVT"], ["Screens", "Dual 10.25\""], ["Boot", "370 L"]],
+    "trims": [
+      { "id": "comfort", "name": "Comfort", "price": 21500, "hp": 147, "accel": 9.9, "economy": "6.9 L/100 km", "drive": "FWD", "features": ["Adaptive cruise", "Wireless CarPlay", "LED lights"] },
+      { "id": "gt", "name": "GT 1.6T", "price": 24900, "hp": 197, "accel": 7.8, "economy": "7.4 L/100 km", "drive": "FWD", "features": ["1.6 turbo, 7-DCT", "Sunroof", "Sony audio", "Sport styling"] }
+    ]
+  },
+  {
+    "id": "jaecoo-j7", "brand": "Jaecoo", "model": "J7", "body": "SUV", "powertrain": "Plug-in Hybrid", "seats": 5,
+    "tagline": "Urban off-road style, plug-in efficiency",
+    "description": "A Range Rover-flavoured design with a waterfall grille and a calm, wood-trimmed cabin. The Super Hybrid version covers most commutes on electricity alone.",
+    "specs": [["Powertrain", "1.5T + electric (SHS)"], ["Screen", "14.8\" portrait"], ["Drive modes", "Mud, sand, snow"], ["Boot", "500 L"]],
+    "trims": [
+      { "id": "1-6t", "name": "1.6T AWD", "price": 31900, "hp": 197, "accel": 8.8, "economy": "8.0 L/100 km", "drive": "AWD", "features": ["Petrol turbo", "Panoramic roof", "540° camera"] },
+      { "id": "shs", "name": "SHS Plug-in Hybrid", "price": 35900, "hp": 279, "accel": 8.5, "rangeKm": 90, "economy": "1.4 L/100 km", "drive": "FWD", "features": ["18.3 kWh battery", "Sony audio", "Ventilated seats", "Head-up display"] }
+    ]
+  },
+  {
+    "id": "jetour-t2", "brand": "Jetour", "model": "T2 Traveller", "body": "SUV", "powertrain": "Petrol", "seats": 5, "offroad": true,
+    "tagline": "Boxy, rugged, ready for the provinces",
+    "description": "Serious 4WD hardware and a bold squared-off design. Ideal for weekend trips to Mondulkiri or the coast, with a comfortable, tech-filled cabin for the drive.",
+    "specs": [["Engine", "2.0 TGDI petrol"], ["Gearbox", "7-speed DCT"], ["Ground clearance", "220 mm"], ["Wading depth", "700 mm"]],
+    "trims": [
+      { "id": "2wd", "name": "2.0T 2WD", "price": 33900, "hp": 254, "accel": 8.6, "economy": "8.8 L/100 km", "drive": "FWD", "features": ["15.6\" screen", "Leather seats", "540° camera"] },
+      { "id": "4wd", "name": "2.0T 4WD", "price": 36900, "hp": 254, "accel": 8.3, "economy": "9.4 L/100 km", "drive": "4WD", "features": ["Intelligent 4WD", "Rear diff lock", "Roof rack", "Off-road modes"] }
+    ]
+  },
+  {
+    "id": "changan-cs75", "brand": "Changan", "model": "CS75 Plus", "body": "SUV", "powertrain": "Petrol", "seats": 5,
+    "tagline": "Sharp-looking SUV, smart value",
+    "description": "Bold styling, a big touchscreen and generous standard kit at a price that leaves room in the budget. Easy to drive in the city, comfortable out of town.",
+    "specs": [["Engine", "1.5 turbo petrol"], ["Gearbox", "7-speed DCT"], ["Screen", "12.3\" touchscreen"], ["Extras", "Panoramic sunroof"]],
+    "trims": [
+      { "id": "luxury", "name": "Luxury", "price": 24900, "hp": 178, "accel": 9.5, "economy": "6.9 L/100 km", "drive": "FWD", "features": ["Panoramic roof", "360° camera", "Leather seats"] },
+      { "id": "premium", "name": "Premium 2.0T", "price": 27900, "hp": 233, "accel": 8.4, "economy": "7.6 L/100 km", "drive": "FWD", "features": ["2.0 turbo, 8-AT", "Ventilated seats", "Adaptive cruise", "Sony audio"] }
+    ]
+  },
+  {
+    "id": "deepal-s07", "brand": "Deepal", "model": "S07", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "Sleek electric SUV with a projector in the dash",
+    "description": "Changan's tech-forward brand, developed with Huawei and CATL. A floating 15.6\" screen that can swivel to the rear, a built-in projector and clean minimalist styling.",
+    "specs": [["Battery", "CATL LFP, 79.97 kWh"], ["Screen", "15.6\" swivelling"], ["Extras", "In-car projector, AR head-up display"], ["Boot", "445 L"]],
+    "trims": [
+      { "id": "standard", "name": "Standard RWD", "price": 32900, "hp": 218, "accel": 7.9, "rangeKm": 485, "drive": "RWD", "features": ["Panoramic roof", "Heat pump", "Adaptive cruise"] },
+      { "id": "premium", "name": "Premium RWD", "price": 35900, "hp": 255, "accel": 6.9, "rangeKm": 520, "drive": "RWD", "features": ["AR head-up display", "Ventilated seats", "Sony audio", "Zero-gravity passenger seat"] }
+    ]
+  },
+  {
+    "id": "mg-4", "brand": "MG", "model": "MG4", "body": "Hatchback", "powertrain": "Electric", "seats": 5,
+    "tagline": "Rear-drive electric hatch that's fun to drive",
+    "description": "Built by SAIC on its MSP platform, the MG4 has 50:50 weight distribution and rear-wheel drive, so it's genuinely entertaining as well as practical and affordable.",
+    "specs": [["Platform", "SAIC MSP, rear-drive"], ["Weight split", "50:50"], ["Boot", "363 L"], ["Charging", "DC up to 140 kW"]],
+    "trims": [
+      { "id": "excite", "name": "Excite 51", "price": 25900, "hp": 170, "accel": 7.7, "rangeKm": 350, "drive": "RWD", "features": ["51 kWh battery", "10.25\" screen", "Adaptive cruise"] },
+      { "id": "trophy", "name": "Trophy 77", "price": 30900, "hp": 245, "accel": 6.5, "rangeKm": 520, "drive": "RWD", "features": ["77 kWh battery", "Heated seats", "360° camera", "Wireless charging"] }
+    ]
+  },
+  {
+    "id": "mg-zs", "brand": "MG", "model": "ZS", "body": "SUV", "powertrain": "Hybrid", "seats": 5,
+    "tagline": "Practical small SUV, now with a hybrid",
+    "description": "The ZS is MG's global best-seller: a sensible, roomy small SUV. The new Hybrid+ version pairs a 1.5 engine with a three-speed electric drive for real fuel savings.",
+    "specs": [["Engine", "1.5L + electric (Hybrid+)"], ["Boot", "443 L"], ["Screen", "12.3\" touchscreen"], ["Warranty", "5 years"]],
+    "trims": [
+      { "id": "core", "name": "Core 1.5", "price": 18900, "hp": 105, "accel": 12.4, "economy": "6.9 L/100 km", "drive": "FWD", "features": ["Petrol", "Rear camera", "Cruise control"] },
+      { "id": "hybrid", "name": "Hybrid+ Essence", "price": 24500, "hp": 194, "accel": 8.7, "economy": "4.8 L/100 km", "drive": "FWD", "features": ["Self-charging hybrid", "360° camera", "Panoramic roof", "Heated seats"] }
+    ]
+  },
+  {
+    "id": "leapmotor-c10", "brand": "Leapmotor", "model": "C10", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "Stellantis-backed mid-size EV SUV",
+    "description": "Leapmotor builds almost everything in-house, which keeps prices low. The C10 has a 14.6\" screen, a panoramic roof and a long list of standard features.",
+    "specs": [["Battery", "CATL LFP, 69.9 kWh"], ["Platform", "LEAP 3.0, cell-to-chassis"], ["Screen", "14.6\" 2.5K"], ["Boot", "435 L"]],
+    "trims": [
+      { "id": "style", "name": "Style BEV", "price": 29900, "hp": 218, "accel": 7.5, "rangeKm": 420, "drive": "RWD", "features": ["Panoramic roof", "Heat pump", "Adaptive cruise"] },
+      { "id": "reev", "name": "Design REEV", "price": 31900, "hp": 215, "accel": 8.5, "rangeKm": 145, "economy": "1.0 L/100 km", "drive": "RWD", "features": ["Range extender", "950 km total range", "Ventilated seats", "Wireless charging"] }
+    ]
+  },
+  {
+    "id": "nio-et5", "brand": "NIO", "model": "ET5", "body": "Sedan", "powertrain": "Electric", "seats": 5, "luxury": true,
+    "tagline": "Premium electric sedan with battery swap",
+    "description": "NIO's sporty sedan rivals the Tesla Model 3 with a richer interior and an AR head-up display. In China, NIO's battery-swap stations change a battery in under five minutes.",
+    "specs": [["Battery", "75 / 100 kWh, swappable"], ["Motors", "Dual, AWD"], ["Display", "AR/VR glasses support"], ["Extras", "Battery swap compatible"]],
+    "trims": [
+      { "id": "75", "name": "Standard 75 kWh", "price": 47900, "hp": 489, "accel": 4.0, "rangeKm": 560, "drive": "AWD", "features": ["Panoramic roof", "Head-up display", "Nomi AI assistant"] },
+      { "id": "100", "name": "Long Range 100 kWh", "price": 53900, "hp": 489, "accel": 4.0, "rangeKm": 710, "drive": "AWD", "features": ["100 kWh battery", "Dolby Atmos 23-speaker", "Massage seats"] }
+    ]
+  },
+  {
+    "id": "xpeng-g6", "brand": "XPeng", "model": "G6", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "800-volt coupe-SUV with ultra-fast charging",
+    "description": "XPeng's tech showcase: an 800 V platform that adds 300 km of range in about 15 minutes, plus one of the most capable driver-assist systems in China.",
+    "specs": [["Platform", "800 V SEPA 2.0"], ["Charging", "10–80% in 20 min"], ["Driver assist", "XNGP"], ["Boot", "571 L"]],
+    "trims": [
+      { "id": "standard", "name": "Standard Range RWD", "price": 34900, "hp": 258, "accel": 6.6, "rangeKm": 435, "drive": "RWD", "features": ["66 kWh battery", "Panoramic roof", "14.96\" screen"] },
+      { "id": "performance", "name": "Performance AWD", "price": 41900, "hp": 476, "accel": 4.1, "rangeKm": 550, "drive": "AWD", "features": ["87.5 kWh battery", "Dual motor", "Ventilated seats", "18-speaker audio"] }
+    ]
+  },
+  {
+    "id": "li-l9", "brand": "Li Auto", "model": "L9", "body": "SUV", "powertrain": "Range Extender", "seats": 6, "luxury": true,
+    "tagline": "Six-seat range-extended family flagship",
+    "description": "A full-size SUV designed around families: six captain-style seats, five screens, a fridge and a projector. Drive on electricity daily, use the petrol generator for road trips.",
+    "specs": [["Powertrain", "1.5T range extender + dual motor"], ["Total range", "1,100 km (CLTC)"], ["Seats", "6 (2+2+2)"], ["Screens", "5, incl. rear entertainment"]],
+    "trims": [
+      { "id": "pro", "name": "Pro", "price": 63900, "hp": 449, "accel": 5.3, "rangeKm": 215, "economy": "0.9 L/100 km", "drive": "AWD", "features": ["Air suspension", "Rear entertainment screen", "Fridge"] },
+      { "id": "ultra", "name": "Ultra", "price": 69900, "hp": 449, "accel": 5.3, "rangeKm": 280, "economy": "0.9 L/100 km", "drive": "AWD", "features": ["LiDAR assist", "Massage in all rows", "21-speaker audio", "52.3 kWh battery"] }
+    ]
+  },
+  {
+    "id": "aion-y", "brand": "GAC Aion", "model": "Y Plus", "body": "SUV", "powertrain": "Electric", "seats": 5,
+    "tagline": "Spacious, affordable electric crossover",
+    "description": "A tall, airy crossover that puts space and value first. Reclining rear seats, a 14.6\" screen and a cabin bigger than its footprint suggests.",
+    "specs": [["Battery", "Magazine LFP"], ["Screen", "14.6\""], ["Rear seats", "Reclining, flat floor"], ["Boot", "Up to 1,000 L"]],
+    "trims": [
+      { "id": "elite", "name": "Elite 410", "price": 23900, "hp": 136, "accel": 8.9, "rangeKm": 410, "drive": "FWD", "features": ["63.2 kWh battery", "Panoramic roof", "Adaptive cruise"] },
+      { "id": "premium", "name": "Premium 490", "price": 26900, "hp": 204, "accel": 7.9, "rangeKm": 490, "drive": "FWD", "features": ["70 kWh battery", "Ventilated seats", "Wireless charging", "360° camera"] }
+    ]
+  },
+  {
+    "id": "wuling-air", "brand": "Wuling", "model": "Air EV", "body": "Hatchback", "powertrain": "Electric", "seats": 4,
+    "tagline": "Tiny, charming city EV",
+    "description": "Under 3 m long in its short version, the Air EV squeezes into any parking spot. Perfect for city commutes, school runs and tuk-tuk-dodging around Phnom Penh.",
+    "specs": [["Length", "2,974 / 3,256 mm"], ["Charging", "AC 3.3 kW (overnight)"], ["Screens", "Dual 10.25\""], ["Turning circle", "8.9 m"]],
+    "trims": [
+      { "id": "standard", "name": "Standard 2-door", "price": 11900, "hp": 40, "accel": 15.0, "rangeKm": 200, "drive": "RWD", "features": ["17.3 kWh battery", "Keyless entry", "Rear camera"] },
+      { "id": "long", "name": "Long Range", "price": 14500, "hp": 67, "accel": 12.0, "rangeKm": 300, "drive": "RWD", "features": ["26.7 kWh battery", "4 seats", "Auto climate"] }
+    ]
+  },
+  {
+    "id": "hongqi-h9", "brand": "Hongqi", "model": "H9", "body": "Sedan", "powertrain": "Petrol", "seats": 5, "luxury": true,
+    "tagline": "China's flagship limousine",
+    "description": "Hongqi, meaning \"red flag\", is China's most prestigious marque. A chauffeur-worthy rear cabin with massage seats, a commanding grille and whisper-quiet refinement.",
+    "specs": [["Gearbox", "7-speed DCT"], ["Length", "5,137 mm"], ["Rear seats", "Heated, ventilated, massage"], ["Audio", "Premium 21-speaker"]],
+    "trims": [
+      { "id": "2-0t", "name": "2.0T Smart", "price": 64900, "hp": 252, "accel": 8.0, "economy": "8.4 L/100 km", "drive": "RWD", "features": ["48V mild hybrid", "Nappa leather", "Rear climate zone"] },
+      { "id": "3-0t", "name": "3.0T V6 Flagship", "price": 79900, "hp": 283, "accel": 7.3, "economy": "10.1 L/100 km", "drive": "AWD", "features": ["V6 supercharged", "Executive rear seats", "Rear entertainment", "Air suspension"] }
+    ]
+  },
+  {
+    "id": "hongqi-ehs9", "brand": "Hongqi", "model": "E-HS9", "body": "SUV", "powertrain": "Electric", "seats": 6, "luxury": true,
+    "tagline": "Electric luxury SUV fit for state occasions",
+    "description": "A full-size electric SUV with a chrome waterfall grille, a cabin swathed in leather and up to 551 hp. Six- or seven-seat layouts, with first-class rear captain's chairs.",
+    "specs": [["Battery", "99 / 120 kWh"], ["Length", "5,209 mm"], ["Seats", "6 or 7"], ["Extras", "Rear entertainment, fridge"]],
+    "trims": [
+      { "id": "comfort", "name": "Comfort 7-seat", "price": 72900, "hp": 435, "accel": 6.9, "rangeKm": 460, "drive": "AWD", "features": ["99 kWh battery", "Air suspension", "Panoramic roof"] },
+      { "id": "flagship", "name": "Flagship 6-seat", "price": 84900, "hp": 551, "accel": 4.9, "rangeKm": 510, "drive": "AWD", "features": ["120 kWh battery", "Captain's chairs", "Massage all rows", "Rear fridge"] }
+    ]
+  }
+]

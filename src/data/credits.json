@@ -1,0 +1,749 @@
+[
+  {
+    "id": "byd-dolphin/2",
+    "file": "2.jpg",
+    "title": "File:BYD Dolphin IAA 2023 1X7A0365.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Dolphin_IAA_2023_1X7A0365.jpg"
+  },
+  {
+    "id": "byd-seagull/1",
+    "file": "1.jpg",
+    "title": "File:BYD Dolphin Surf IAA 2025 DSC 2256.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Dolphin_Surf_IAA_2025_DSC_2256.jpg"
+  },
+  {
+    "id": "byd-seagull/2",
+    "file": "2.jpg",
+    "title": "File:2023 BYD Seagull (front).jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_BYD_Seagull_(front).jpg"
+  },
+  {
+    "id": "byd-sealion7/1",
+    "file": "1.jpg",
+    "title": "File:BYD Sealion 07 EV DSC 8264.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_07_EV_DSC_8264.jpg"
+  },
+  {
+    "id": "byd-han/1",
+    "file": "1.jpg",
+    "title": "File:BYD Han EV IAA 2023 1X7A0646.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Han_EV_IAA_2023_1X7A0646.jpg"
+  },
+  {
+    "id": "byd-han/2",
+    "file": "2.jpg",
+    "title": "File:BYD Han DM 007.jpg",
+    "artist": "Jengtingchen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Han_DM_007.jpg"
+  },
+  {
+    "id": "byd-han/3",
+    "file": "3.jpg",
+    "title": "File:BYD Han EV 20210214.jpg",
+    "artist": "Evnerd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Han_EV_20210214.jpg"
+  },
+  {
+    "id": "byd-tang/1",
+    "file": "1.jpg",
+    "title": "File:BYD Tang L EV IAA 2025 DSC 2306.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg"
+  },
+  {
+    "id": "byd-tang/2",
+    "file": "2.jpg",
+    "title": "File:2024 BYD Tang GIMS 2024 1X7A2342.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_BYD_Tang_GIMS_2024_1X7A2342.jpg"
+  },
+  {
+    "id": "geely-coolray/1",
+    "file": "1.jpg",
+    "title": "File:2018 Geely Binyue.jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Geely_Binyue.jpg"
+  },
+  {
+    "id": "geely-coolray/2",
+    "file": "2.jpg",
+    "title": "File:Geely Binyue facelift front 2.jpg",
+    "artist": "Randolph1981",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Binyue_facelift_front_2.jpg"
+  },
+  {
+    "id": "geely-coolray/3",
+    "file": "3.jpg",
+    "title": "File:Geely Binyue facelift parked in a park.jpg",
+    "artist": "GZrex",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Binyue_facelift_parked_in_a_park.jpg"
+  },
+  {
+    "id": "geely-monjaro/1",
+    "file": "1.jpg",
+    "title": "File:Geely Monjaro.jpg",
+    "artist": "Milhouse35",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Monjaro.jpg"
+  },
+  {
+    "id": "geely-monjaro/2",
+    "file": "2.jpg",
+    "title": "File:Geely Xingyue L IMG006.jpg",
+    "artist": "Anonymousfox36",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Xingyue_L_IMG006.jpg"
+  },
+  {
+    "id": "omoda-5/1",
+    "file": "1.jpg",
+    "title": "File:Chery Omoda 5 003.jpg",
+    "artist": "Zoerides",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_Omoda_5_003.jpg"
+  },
+  {
+    "id": "omoda-5/2",
+    "file": "2.jpg",
+    "title": "File:Chery Omoda 5 012.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_Omoda_5_012.jpg"
+  },
+  {
+    "id": "jaecoo-j7/1",
+    "file": "1.jpg",
+    "title": "File:Chery Explore 06 003.jpg",
+    "artist": "Quzhouliulian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_Explore_06_003.jpg"
+  },
+  {
+    "id": "jaecoo-j7/2",
+    "file": "2.jpg",
+    "title": "File:2024 Jaecoo J7.jpg",
+    "artist": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7.jpg"
+  },
+  {
+    "id": "jaecoo-j7/3",
+    "file": "3.jpg",
+    "title": "File:2024 Jaecoo J7 2.jpg",
+    "artist": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7_2.jpg"
+  },
+  {
+    "id": "haval-jolion/1",
+    "file": "1.jpg",
+    "title": "File:GWM Haval Jolion Pro Leonberg 2026 IMG 8660.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Leonberg_2026_IMG_8660.jpg"
+  },
+  {
+    "id": "haval-jolion/2",
+    "file": "2.jpg",
+    "title": "File:Haval Jolion 1st gen in Moscow 2024 front.jpg",
+    "artist": "Nord794ub",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haval_Jolion_1st_gen_in_Moscow_2024_front.jpg"
+  },
+  {
+    "id": "haval-jolion/3",
+    "file": "3.jpg",
+    "title": "File:2020 Great Wall Haval Jolion (front).jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Great_Wall_Haval_Jolion_(front).jpg"
+  },
+  {
+    "id": "haval-h9/1",
+    "file": "1.jpg",
+    "title": "File:Haval H9 facelift 003.jpg",
+    "artist": "Jengtingchen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haval_H9_facelift_003.jpg"
+  },
+  {
+    "id": "haval-h9/2",
+    "file": "2.jpg",
+    "title": "File:Haval H9 China 2015-04-08.jpg",
+    "artist": "Navigator84",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haval_H9_China_2015-04-08.jpg"
+  },
+  {
+    "id": "mg-4/1",
+    "file": "1.jpg",
+    "title": "File:MG4 EV Automesse Ludwigsburg 2022 1X7A5920.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MG4_EV_Automesse_Ludwigsburg_2022_1X7A5920.jpg"
+  },
+  {
+    "id": "mg-4/2",
+    "file": "2.jpg",
+    "title": "File:MG Mulan 001.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MG_Mulan_001.jpg"
+  },
+  {
+    "id": "mg-zs/1",
+    "file": "1.jpg",
+    "title": "File:MG ZS Facelift 1X7A6412.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MG_ZS_Facelift_1X7A6412.jpg"
+  },
+  {
+    "id": "mg-zs/2",
+    "file": "2.jpg",
+    "title": "File:MG ZS EV Facelift 1X7A5867.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MG_ZS_EV_Facelift_1X7A5867.jpg"
+  },
+  {
+    "id": "mg-zs/3",
+    "file": "3.jpg",
+    "title": "File:2024 MG ZS Hybrid+ (France) front view.png",
+    "artist": "La Revue Automobile",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_MG_ZS_Hybrid%2B_(France)_front_view.png"
+  },
+  {
+    "id": "leapmotor-c10/1",
+    "file": "1.jpg",
+    "title": "File:Leapmotor C10 Leonberg 2026 IMG 8600 (cropped).jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_C10_Leonberg_2026_IMG_8600_(cropped).jpg"
+  },
+  {
+    "id": "leapmotor-c10/2",
+    "file": "2.jpg",
+    "title": "File:Leapmotor C10 EREV Classic-Gala 2025 DSC 0779.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg"
+  },
+  {
+    "id": "leapmotor-c10/3",
+    "file": "3.jpg",
+    "title": "File:Leapmotor C10 IAA 2023 1X7A0247.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_C10_IAA_2023_1X7A0247.jpg"
+  },
+  {
+    "id": "deepal-s07/1",
+    "file": "1.jpg",
+    "title": "File:2023 Chang'an Shenlan S7.jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an_Shenlan_S7.jpg"
+  },
+  {
+    "id": "deepal-s07/2",
+    "file": "2.jpg",
+    "title": "File:Shenlan S7 005.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shenlan_S7_005.jpg"
+  },
+  {
+    "id": "nio-et5/1",
+    "file": "1.jpg",
+    "title": "File:NIO ET5 IMG 8291.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_IMG_8291.jpg"
+  },
+  {
+    "id": "nio-et5/2",
+    "file": "2.jpg",
+    "title": "File:NIO ET5 Touring Motorworld Munich 1X7A0033.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring_Motorworld_Munich_1X7A0033.jpg"
+  },
+  {
+    "id": "nio-et5/3",
+    "file": "3.jpg",
+    "title": "File:NIO ET5 1X7A7324.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NIO_ET5_1X7A7324.jpg"
+  },
+  {
+    "id": "xpeng-g6/1",
+    "file": "1.jpg",
+    "title": "File:XPeng G6 (2025) IAA 2025 DSC 2057.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:XPeng_G6_(2025)_IAA_2025_DSC_2057.jpg"
+  },
+  {
+    "id": "xpeng-g6/2",
+    "file": "2.jpg",
+    "title": "File:XPeng G6 (2025) IAA 2025 DSC 1710.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:XPeng_G6_(2025)_IAA_2025_DSC_1710.jpg"
+  },
+  {
+    "id": "li-l9/1",
+    "file": "1.jpg",
+    "title": "File:Li Auto L9 001.jpg",
+    "artist": "SAIC GM sucks",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Li_Auto_L9_001.jpg"
+  },
+  {
+    "id": "li-l9/2",
+    "file": "2.jpg",
+    "title": "File:Li Auto L9 2022102501.jpg",
+    "artist": "Evnerd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Li_Auto_L9_2022102501.jpg"
+  },
+  {
+    "id": "li-l9/3",
+    "file": "3.jpg",
+    "title": "File:Li Auto L9 II 003.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Li_Auto_L9_II_003.jpg"
+  },
+  {
+    "id": "aion-y/1",
+    "file": "1.jpg",
+    "title": "File:Aion Y 001.jpg",
+    "artist": "Jengtingchen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aion_Y_001.jpg"
+  },
+  {
+    "id": "aion-y/2",
+    "file": "2.jpg",
+    "title": "File:2021 GAC Aion Y (front).jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_GAC_Aion_Y_(front).jpg"
+  },
+  {
+    "id": "aion-y/3",
+    "file": "3.jpg",
+    "title": "File:Aion Y 006.jpg",
+    "artist": "Jengtingchen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aion_Y_006.jpg"
+  },
+  {
+    "id": "wuling-air/2",
+    "file": "2.jpg",
+    "title": "File:Wuling Air EV (Rear), Jakarta, Indonesia.jpg",
+    "artist": "RichardSummersault",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuling_Air_EV_(Rear),_Jakarta,_Indonesia.jpg"
+  },
+  {
+    "id": "wuling-air/3",
+    "file": "3.jpg",
+    "title": "File:Wuling Air EV IMG005.jpg",
+    "artist": "Zotyefan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuling_Air_EV_IMG005.jpg"
+  },
+  {
+    "id": "hongqi-ehs9/1",
+    "file": "1.jpg",
+    "title": "File:Hongqi E-HS9 IMG 0753 (cropped).jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongqi_E-HS9_IMG_0753_(cropped).jpg"
+  },
+  {
+    "id": "hongqi-ehs9/2",
+    "file": "2.jpg",
+    "title": "File:Hongqi E-HS9 IMG 0784.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongqi_E-HS9_IMG_0784.jpg"
+  },
+  {
+    "id": "zeekr-x/1",
+    "file": "1.jpg",
+    "title": "File:Zeekr X, Almaty (LRM 20240331 124050).jpg",
+    "artist": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeekr_X,_Almaty_(LRM_20240331_124050).jpg"
+  },
+  {
+    "id": "zeekr-x/2",
+    "file": "2.jpg",
+    "title": "File:2023 Zeekr X (front).jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Zeekr_X_(front).jpg"
+  },
+  {
+    "id": "zeekr-x/3",
+    "file": "3.jpg",
+    "title": "File:Zeekr X 012.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeekr_X_012.jpg"
+  },
+  {
+    "id": "zeekr-x/4",
+    "file": "4.jpg",
+    "title": "File:Zeekr X 006.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeekr_X_006.jpg"
+  },
+  {
+    "id": "tank-500/1",
+    "file": "1.jpg",
+    "title": "File:Tank 500 IMG001.jpg",
+    "artist": "Anonymousfox36",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tank_500_IMG001.jpg"
+  },
+  {
+    "id": "tank-500/2",
+    "file": "2.jpg",
+    "title": "File:Tank 500 001.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tank_500_001.jpg"
+  },
+  {
+    "id": "byd-seal/1",
+    "file": "1.jpg",
+    "title": "File:BYD Seal IAA 2023 1X7A0371.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0371.jpg"
+  },
+  {
+    "id": "byd-seal/3",
+    "file": "3.jpg",
+    "title": "File:BYD Seal IAA 2023 1X7A0502.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0502.jpg"
+  },
+  {
+    "id": "byd-atto3/1",
+    "file": "1.jpg",
+    "title": "File:BYD Atto 3 1X7A6495.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_1X7A6495.jpg"
+  },
+  {
+    "id": "byd-atto3/2",
+    "file": "2.jpg",
+    "title": "File:BYD Atto 3 Evo IMG 7851.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_Evo_IMG_7851.jpg"
+  },
+  {
+    "id": "xiaomi-su7/1",
+    "file": "1.jpg",
+    "title": "File:(CHN-Shanghai) Private Xiaomi SU7 沪A7WE106 2024-11-24.jpg",
+    "artist": "S5A-0043",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg"
+  },
+  {
+    "id": "xiaomi-su7/2",
+    "file": "2.jpg",
+    "title": "File:Xiaomi SU7 001.jpg",
+    "artist": "Zoerides",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_SU7_001.jpg"
+  },
+  {
+    "id": "xiaomi-su7/3",
+    "file": "3.jpg",
+    "title": "File:Xiaomi SU7 006.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_SU7_006.jpg"
+  },
+  {
+    "id": "zeekr-001/1",
+    "file": "1.jpg",
+    "title": "File:Moscow - Zeekr 001 - 2025-9.jpg",
+    "artist": "Юрий Д.К.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_-_Zeekr_001_-_2025-9.jpg"
+  },
+  {
+    "id": "zeekr-001/2",
+    "file": "2.jpg",
+    "title": "File:Zeekr 001 by the curb.jpg",
+    "artist": "GZrex",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeekr_001_by_the_curb.jpg"
+  },
+  {
+    "id": "geely-ex5/1",
+    "file": "1.jpg",
+    "title": "File:Geely Galaxy E5 001.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_E5_001.jpg"
+  },
+  {
+    "id": "geely-ex5/2",
+    "file": "2.jpg",
+    "title": "File:Geely Galaxy E5 007.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_E5_007.jpg"
+  },
+  {
+    "id": "haval-h6/2",
+    "file": "2.jpg",
+    "title": "File:Haval H6 Supreme+ Edition IMG001.jpg",
+    "artist": "Zotyefan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haval_H6_Supreme%2B_Edition_IMG001.jpg"
+  },
+  {
+    "id": "chery-tiggo8/1",
+    "file": "1.jpg",
+    "title": "File:Chery Tiggo 8 Pro 010.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_8_Pro_010.jpg"
+  },
+  {
+    "id": "chery-tiggo8/2",
+    "file": "2.jpg",
+    "title": "File:Chery Tiggo 8 Pro 008.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_8_Pro_008.jpg"
+  },
+  {
+    "id": "jetour-t2/1",
+    "file": "1.jpg",
+    "title": "File:Jetour Traveller 001.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jetour_Traveller_001.jpg"
+  },
+  {
+    "id": "jetour-t2/2",
+    "file": "2.jpg",
+    "title": "File:Jetour Traveller 010.jpg",
+    "artist": "Zotyefan",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Jetour_Traveller_010.jpg"
+  },
+  {
+    "id": "changan-cs75/1",
+    "file": "1.jpg",
+    "title": "File:Changan CS75 Plus 006.jpg",
+    "artist": "Jengtingchen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Changan_CS75_Plus_006.jpg"
+  },
+  {
+    "id": "changan-cs75/2",
+    "file": "2.jpg",
+    "title": "File:2019 Chang'an CS75 Plus (front).jpg",
+    "artist": "User3204",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Chang%27an_CS75_Plus_(front).jpg"
+  },
+  {
+    "id": "tank-300/1",
+    "file": "1.jpg",
+    "title": "File:Tank 300.jpg",
+    "artist": "Jengtingchen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tank_300.jpg"
+  },
+  {
+    "id": "tank-300/2",
+    "file": "2.jpg",
+    "title": "File:Wey Tank 300 01.jpg",
+    "artist": "Li Yinghonghh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wey_Tank_300_01.jpg"
+  },
+  {
+    "id": "byd-shark6/1",
+    "file": "1.jpg",
+    "title": "File:2025 BYD Shark 6 DMO front view 01.png",
+    "artist": "iMoD Official",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_BYD_Shark_6_DMO_front_view_01.png"
+  },
+  {
+    "id": "byd-shark6/2",
+    "file": "2.jpg",
+    "title": "File:2025 BYD Shark 6 with optional accessories.png",
+    "artist": "iMoD Official",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_BYD_Shark_6_with_optional_accessories.png"
+  },
+  {
+    "id": "byd-shark6/3",
+    "file": "3.jpg",
+    "title": "File:2025 BYD Shark 6 interior.png",
+    "artist": "iMoD Official",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_BYD_Shark_6_interior.png"
+  },
+  {
+    "id": "hongqi-h9/1",
+    "file": "1.jpg",
+    "title": "File:2024 Hongqi H9 DSC 1251.jpg",
+    "artist": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Hongqi_H9_DSC_1251.jpg"
+  },
+  {
+    "id": "hongqi-h9/2",
+    "file": "2.jpg",
+    "title": "File:Hongqi H9, Ho Chi Minh City (LRM 20230826 155017).jpg",
+    "artist": "MB-one",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongqi_H9,_Ho_Chi_Minh_City_(LRM_20230826_155017).jpg"
+  },
+  {
+    "id": "hongqi-h9/3",
+    "file": "3.jpg",
+    "title": "File:Hongqi H9 with Shandong plates.jpg",
+    "artist": "Benlisquare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hongqi_H9_with_Shandong_plates.jpg"
+  },
+  {
+    "id": "byd-sealion7/2",
+    "file": "2.jpg",
+    "title": "File:BYD Sealion 7 Classic-Gala 2025 DSC 0775.jpg",
+    "artist": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"
+  },
+  {
+    "id": "wuling-air/1",
+    "file": "1.jpg",
+    "title": "File:Wuling Air EV 001.jpg",
+    "artist": "JustAnotherCarDesigner",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Wuling_Air_EV_001.jpg"
+  }
+]
